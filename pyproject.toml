@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "irrigation-planner-cli"
+version = "0.1.0"
+description = "A lightweight command\u2011line tool that reads a plots CSV, crop\u2011parameter JSON, and rainfall forecast CSV to compute cumulative irrigation volumes per plot. It outputs a plain\u2011text table and can optionally write a JSON report. The tool flags days where the daily deficit exceeds a user\u2011supplied limit."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+
+[project.scripts]
+"irrigation-planner-cli" = "irrigation_planner_cli:main"
+
+[project.urls]
+Repository = "https://github.com/ScobieWorks/irrigation-planner-cli"
+
+[tool.setuptools]
+py-modules = ["irrigation_planner_cli"]
